@@ -115,10 +115,11 @@ Demais tipos não serão considerados.
 8. Receba 100 números inteiros reais. Verifique e mostre o maior e o menor valor. 
    > Obs.: somente valores positivos.
 
-9. Calcule a quantidade de grãos contidos em um tabuleiro de xadrez onde: 
-Casa|Quantidade
----|---
-1 2 3 4 ... 64 | 1 2 4 8 ... N
+9. Calcule a quantidade de grãos contidos em um tabuleiro de xadrez onde:
+    
+  Casa|Quantidade
+  ---|---
+  1 2 3 4 ... 64 | 1 2 4 8 ... N
 
 10. Receba 2 números inteiros. Verifique e mostre todos os números primos existentes entre eles.
 
