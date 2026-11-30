@@ -128,4 +128,18 @@ Casa|Quantidade
 
 15. Calcule e mostre a série 1 – 2/4 + 3/9 – 4/16 + 5/25 - ... + 15/225
 
+## Parte 4 - Algoritmos de Funções Recursivas em Java
+ 
+1. Calcules as seguintes séries utilizando funções recursivas:
+    
+* Serie1 = (1+2+3+ ... +100)
+
+* Serie2 = (N) + (N-1) + (N-2) + ... + (1)
+
+* Serie3 = (1/1) + (1/2) + (1/3) + .... + (1/N)
+
+* Serie4 = (N/1) +(N-1/2 ) + (N-2/ 3) + .... + (1/N)
+
+* Serie5 = (N)! + (N-1)! + (N-2)! + ... + (1)!
+
 
