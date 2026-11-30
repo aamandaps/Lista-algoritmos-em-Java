@@ -44,6 +44,8 @@ no Salário Líquido. Exiba o salário a receber.
 17. Calcule a quantidade de litros gastos em uma viagem, sabendo que o automóvel faz 12 km/l.
 Receber o tempo de percurso e a velocidade média.
 
+<br>
+
 ## Parte 2 - Algoritmos de Estruturas de Decisão em Java
 
 1. Receba 2 valores inteiros. Calcule e mostre a diferença entre eles.
@@ -55,11 +57,11 @@ e mostre a existência de raízes reais e se caso exista, calcule e mostre.
 
 4. Receba 4 notas bimestrais de um aluno. Calcule e mostre a média aritmética. Mostre a
 mensagem de acordo com a média:
-* Se a média for >= 6,0 exibir “APROVADO”;
+   * Se a média for >= 6,0 exibir “APROVADO”;
 
-* Se a média for >= 3,0 ou < 6,0 exibir “EXAME”;
+   * Se a média for >= 3,0 ou < 6,0 exibir “EXAME”;
 
-* Se a média for < 3,0 exibir “RETIDO”.
+   * Se a média for < 3,0 exibir “RETIDO”.
 
 5. Receba 2 valores inteiros e diferentes. Mostre seus valores em ordem crescente.
 
@@ -86,11 +88,13 @@ Venda Mensal | Preço Atual | Preço Novo
 ">= 500 e < 1000" | ">= 30.00 e < 80.00" | "+ 15%"
 ">= 1000" | ">= 80.00" | "- 5%"
 
-* Obs.: para outras condições, preço novo será igual ao preço atual.
+> Obs.: para outras condições, preço novo será igual ao preço atual.
 
 12. Receba o tipo de investimento (1 = poupança e 2 = renda fixa) e o valor do investimento.
 Calcule e mostre o valor corrigido em 30 dias sabendo que a poupança = 3% e a renda fixa = 5%.
 Demais tipos não serão considerados.
+
+<br>
 
 ## Parte 3 - Algoritmos de Estrutura de Repetição em Java 
 
@@ -109,7 +113,7 @@ Demais tipos não serão considerados.
 7. Receba um número inteiro. Calcule e mostre a série de Fibonacci até o seu N’nésimo termo.
 
 8. Receba 100 números inteiros reais. Verifique e mostre o maior e o menor valor. 
-  * Obs.: somente valores positivos.
+   > Obs.: somente valores positivos.
 
 9. Calcule a quantidade de grãos contidos em um tabuleiro de xadrez onde: 
 Casa|Quantidade
@@ -128,18 +132,103 @@ Casa|Quantidade
 
 15. Calcule e mostre a série 1 – 2/4 + 3/9 – 4/16 + 5/25 - ... + 15/225
 
+<br>
+
 ## Parte 4 - Algoritmos de Funções Recursivas em Java
  
 1. Calcules as seguintes séries utilizando funções recursivas:
     
-* Serie1 = (1+2+3+ ... +100)
+   * Serie1 = (1+2+3+ ... +100)
 
-* Serie2 = (N) + (N-1) + (N-2) + ... + (1)
+   * Serie2 = (N) + (N-1) + (N-2) + ... + (1)
 
-* Serie3 = (1/1) + (1/2) + (1/3) + .... + (1/N)
+   * Serie3 = (1/1) + (1/2) + (1/3) + .... + (1/N)
 
-* Serie4 = (N/1) +(N-1/2 ) + (N-2/ 3) + .... + (1/N)
+   * Serie4 = (N/1) +(N-1/2 ) + (N-2/ 3) + .... + (1/N)
 
-* Serie5 = (N)! + (N-1)! + (N-2)! + ... + (1)!
+   * Serie5 = (N)! + (N-1)! + (N-2)! + ... + (1)!
 
+<br>
+
+## Parte 5 - Modularização em Java dos Algoritmos das Estruturas de Decisão e Repetição
+
+<br>
+
+## Parte 6 - Algoritmos utilizando Arrays em Java
+
+### Vetores
+1. Criar e coletar um vetor [50] inteiro. Calcular e exibir: 
+   * A média dos valores entre 10 e 200; 
+   *  A soma dos números ímpares. 
+
+2. Criar e coletar um vetor [100] inteiro e exibir: 
+   * O maior e o menor valor; 
+   * A média dos valores. 
+
+3. Criar e coletar valores inteiros nos vetores VT1[3] e VT2[3]. Concatenar esses 
+valores em um 3º vetor (VT3[6]) e mostrar os seus dados. P. ex:
+
+Vetor1 | 1 | 2 | 3
+--- | --- | --- | --- |
+Vetor2 | 4 | 5 | 6
+
+Vetor3 | 1 | 2 | 3 | 4 | 5 | 6
+--- | --- | --- | --- | --- | --- | ----
+
+4. Criar e coletar em um vetor [30] real e calcular e exibir: 
+   *  A média do grupo; 
+   *  A quantidade de notas acima do grupo; 
+   *  As posições dos valores abaixo da média do grupo.
+
+5. Criar e coletar em um vetor [20] inteiro. Calcule e exiba, segundo: 
+$$\sum_{i=1}^{10} (A[1] - A[21-1])$$
+
+6. Criar e coletar em um vetor [20] com números aleatórios. Classificar este vetor 
+em ordem crescente e mostre os dados.
+
+7. A partir do exercício 6 (vetor classificado) solicitar um valor qualquer e 
+verificar a sua existência no vetor (utilizar pesquisa binária).
+
+### Matrizes
+
+1. Criar e carregar uma matriz [4][3] inteiro com quantidade de produtos 
+vendidos em 4 semanas. Calcular e exibir: 
+   *  A quantidade de cada produto vendido no mês; 
+   *  A quantidade de produtos vendidos por semana; 
+   *  O total de produtos vendidos no mês.
+
+2. Criar e carregar uma matriz [4][4] com valores aleatórios, sendo que a 
+diagonal principal terá seus dados carregados no programa segundo:
+
+| | | | |
+|---|---|---|---|
+| 1 | ... | ... | ... |
+| ... | 4 | ... | ... |
+| ... | ... | 16 | ... |
+| ... | ... | ... | 64 |
+
+ 3. Criar uma matriz [8][8] onde o programa irá carregar segundo:
+
+casa | 1 | 2 | 3 | 4 | ... | Exibir soma dos
+--- | --- | --- | --- | --- | --- | ----
+valor | 1 | 2 | 4 | 8 | ... | valores
+
+4. Criar uma matriz [8][8] inteiro e o programa irá carregar segundo:
+   
+| | | | | | | | |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 1 | 2 | 2 | 2 | 2 | 2 | 2 | 1 |
+| 1 | 2 | 3 | 3 | 3 | 3 | 2 | 1 |
+| 1 | 2 | 3 | 4 | 4 | 3 | 2 | 1 |
+| 1 | 2 | 3 | 4 | 4 | 3 | 2 | 1 |
+| 1 | 2 | 3 | 3 | 3 | 3 | 2 | 1 |
+| 1 | 2 | 2 | 2 | 2 | 2 | 2 | 1 |
+| 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+5. Carregar códigos das peças em um tabuleiro de xadrez, onde:
+
+Código | 1 | 2 | 3 | 4 | 5 | 6 | 7
+--- | --- | --- | --- | --- | --- | --- | ---
+Peça | Peão | Torre | Bispo | Cavalo | Rainha | Rei | Vazio
 
